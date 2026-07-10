@@ -6,6 +6,21 @@ import PageNavigation from '../PageNavigation/PageNavigation';
 
 const projects = [
   {
+    title: "GenZiiShop",
+    description: "A modern e-commerce platform for Gen Z shoppers with trendy products.",
+    tech: ["React", "Tailwind", "TypeScript", "JavaScript", "Redux", "Node.js", "Express", "PostgreSQL"],
+    demo: "https://e-commerce-project-liard-theta.vercel.app/",
+    github: "https://github.com/m-bwela/E-Commerce-Project",
+    icon: "🛒",
+    gradient: "linear-gradient(135deg, #7c3aed 0%, #a259f7 100%)",
+    caseStudy: {
+      challenge: "Creating a responsive e-commerce platform with a modern UI and secure backend.",
+      solution: "Implemented a React frontend with Tailwind CSS for styling, and a Node.js/Express backend with PostgreSQL for data management.",
+      outcome: "A fully functional e-commerce site that allows users to browse products, add to cart, and checkout securely."
+    }
+  },
+
+  {
     title: "Chat App",
     description: "A Full-Stack real-time messaging application for conversations and friendly chats.",
     tech: ["React", "Tailwind", "Socket.io", "Node.js", "Express"],
