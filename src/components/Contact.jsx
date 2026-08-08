@@ -69,21 +69,14 @@ export default function Contact() {
             label: 'Email',
             value: 'tyejoseph732@gmail.com',
             href: 'mailto:tyejoseph732@gmail.com',
-            color: '#c084fc'
+            color: '#00ff88'
         },
         {
-            icon: '📱',
-            label: 'Phone',
-            value: '+254 714 430 308',
-            href: 'tel:+254714430308',
-            color: '#4ade80'
-        },
-        {
-            icon: '💼',
+            icon: '�',
             label: 'LinkedIn',
             value: 'tye-nzambu',
             href: 'https://www.linkedin.com/in/tye-nzambu-07254muzan',
-            color: '#a855f7',
+            color: '#00e600',
             external: true
         },
         {
@@ -91,7 +84,7 @@ export default function Contact() {
             label: 'GitHub',
             value: 'm-bwela',
             href: 'https://github.com/m-bwela',
-            color: '#f472b6',
+            color: '#4dff91',
             external: true
         }
     ];

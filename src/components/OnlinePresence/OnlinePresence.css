@@ -12,23 +12,23 @@
   align-items: center;
   gap: 0.5rem;
   padding: 0.7rem 1.6rem;
-  background: linear-gradient(90deg, #a259f7 0%, #c084fc 100%);
-  color: #fff;
+  background: linear-gradient(90deg, #00e600 0%, #00ff88 100%);
+  color: #0a0a0a;
   font-weight: 600;
   font-size: 1.08rem;
   border-radius: 2rem;
   text-decoration: none;
-  box-shadow: 0 2px 8px rgba(0,123,255,0.10);
+  box-shadow: 0 2px 8px rgba(0,230,0,0.15);
   letter-spacing: 0.5px;
   transition: all 0.2s ease;
   border: 1.5px solid transparent;
 }
 
 .home-link:hover {
-  background: #fff;
-  color: #a259f7;
-  box-shadow: 0 4px 16px rgba(0,123,255,0.18);
-  border-color: #a259f7;
+  background: #0a0a0a;
+  color: #00e600;
+  box-shadow: 0 4px 16px rgba(0,230,0,0.25);
+  border-color: #00e600;
   transform: translateY(-2px);
 }
 
@@ -37,7 +37,7 @@
   max-width: 1200px;
   margin: 2rem auto;
   padding: 3rem 2rem;
-  background: linear-gradient(135deg, #1B262C 0%, #1B1A55 100%);
+  background: linear-gradient(135deg, #080f08 0%, #0d1a0f 100%);
   border-radius: 1.5rem;
   box-shadow: 0 4px 24px rgba(0,0,0,0.1);
   overflow: hidden;
@@ -46,7 +46,7 @@
 .section-title {
   text-align: center;
   font-size: 2.5rem;
-  color: #c084fc;
+  color: #00ff88;
   margin-bottom: 1rem;
   font-weight: 700;
   letter-spacing: 1px;
@@ -55,7 +55,7 @@
 .section-description {
   text-align: center;
   font-size: 1.1rem;
-  color: #DCD6F7;
+  color: #d4ffd4;
   margin-bottom: 3rem;
   max-width: 600px;
   margin-left: auto;
@@ -78,7 +78,7 @@
   width: 150px;
   height: 150px;
   background: rgba(255, 255, 255, 0.05);
-  border: 2px solid rgba(76, 201, 240, 0.3);
+  border: 2px solid rgba(0, 230, 0, 0.3);
   border-radius: 50%;
   padding: 0;
   display: flex;
@@ -188,7 +188,7 @@
   align-items: center;
   justify-content: center;
   font-size: 1.8rem;
-  color: #c084fc;
+  color: #00ff88;
   transition: all 0.4s ease;
 }
 
@@ -212,7 +212,7 @@
 .visit-link {
   display: inline-block;
   font-size: 0.85rem;
-  color: #c084fc;
+  color: #00ff88;
   font-weight: 600;
   transition: all 0.3s ease;
   margin-top: 0.3rem;

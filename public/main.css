@@ -5,7 +5,7 @@
   left: 16px;
   z-index: 10000;
   padding: 0.75rem 1.5rem;
-  background: #7c3aed;
+  background: #00a829;
   color: #fff;
   border-radius: 0 0 8px 8px;
   font-weight: 600;
@@ -18,7 +18,7 @@
 
 /* Focus-visible styles for keyboard navigation */
 :focus-visible {
-  outline: 2px solid #a78bfa;
+  outline: 2px solid #00ff88;
   outline-offset: 2px;
 }
 
@@ -32,12 +32,8 @@ html, body {
   height: 100%;
   margin: 0;
   padding: 0;
-  background-color: #07001f !important;
-  background-image: url("https://www.transparenttextures.com/patterns/football-no-lines.png") !important;
-  background-size: cover;
-  background-repeat: repeat;
-  background-position: center center;
-  background-attachment: scroll; /* Changed from fixed for better mobile performance */
+  background-color: #0a0a0a !important;
+  background-image: none !important;
   font-family: 'Segoe UI', 'Roboto', 'Helvetica Neue', Arial, sans-serif;
   font-size: 1.05rem;
   line-height: 1.7;
@@ -92,10 +88,10 @@ html, body {
   align-items: center;
   gap: 4px;
   padding: 6px;
-  background: rgba(15, 12, 41, 0.75);
+  background: rgba(5, 20, 5, 0.85);
   backdrop-filter: blur(20px) saturate(180%);
   -webkit-backdrop-filter: blur(20px) saturate(180%);
-  border: 1px solid rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(0, 230, 0, 0.15);
   border-radius: 50px;
   box-shadow:
     0 8px 32px rgba(0, 0, 0, 0.3),
@@ -133,16 +129,16 @@ html, body {
 }
 
 .glass-nav-link.active {
-  color: #fff;
-  background: linear-gradient(135deg, rgba(76, 201, 240, 0.25), rgba(168, 85, 247, 0.25));
+  color: #00ff88;
+  background: rgba(0, 230, 0, 0.12);
   box-shadow:
-    0 0 20px rgba(76, 201, 240, 0.15),
-    0 0 0 1px rgba(76, 201, 240, 0.2) inset;
+    0 0 20px rgba(0, 230, 0, 0.15),
+    0 0 0 1px rgba(0, 230, 0, 0.25) inset;
   font-weight: 600;
 }
 
 .glass-nav-link:focus-visible {
-  outline: 2px solid #c084fc;
+  outline: 2px solid #00ff88;
   outline-offset: 2px;
 }
 
@@ -160,10 +156,10 @@ html, body {
     gap: 2px;
     padding: 6px 4px;
     border-radius: 20px;
-    background: rgba(15, 12, 41, 0.92);
+    background: rgba(5, 20, 5, 0.95);
     box-shadow:
       0 -4px 24px rgba(0, 0, 0, 0.3),
-      0 0 0 1px rgba(255, 255, 255, 0.06) inset;
+      0 0 0 1px rgba(0, 230, 0, 0.08) inset;
   }
 
   .glass-nav-link {
@@ -181,8 +177,8 @@ html, body {
   }
 
   .glass-nav-link.active {
-    background: rgba(76, 201, 240, 0.15);
-    box-shadow: 0 0 12px rgba(76, 201, 240, 0.1) inset;
+    background: rgba(0, 230, 0, 0.12);
+    box-shadow: 0 0 12px rgba(0, 230, 0, 0.12) inset;
   }
 
 
@@ -204,17 +200,17 @@ html, body {
 
 
 :root {
-  /* Purple & Black Color Palette */
-  --primary-dark: #1a0025;         /* Deep purple-black */
-  --primary: #a259f7;              /* Vibrant purple */
-  --primary-light: #c084fc;        /* Light purple */
-  --secondary: #000000;            /* True black */
-  --accent: #7c3aed;               /* Accent purple */
-  --text-primary: #f3f0ff;         /* Light purple-white for text */
-  --text-secondary: #d1c4e9;       /* Muted lavender for secondary text */
-  --bg-dark: #0a0014;              /* Very dark purple-black for backgrounds */
-  --bg-card: rgba(124, 58, 237, 0.07);      /* Soft purple card background */
-  --bg-card-hover: rgba(162, 89, 247, 0.12);/* Hover effect for cards */
+  /* Terminal Green Palette */
+  --primary-dark: #0d1a0f;
+  --primary: #00e600;
+  --primary-light: #00ff88;
+  --secondary: #000000;
+  --accent: #00a829;
+  --text-primary: #d4ffd4;
+  --text-secondary: #a0d4a0;
+  --bg-dark: #0a0a0a;
+  --bg-card: rgba(0, 168, 41, 0.07);
+  --bg-card-hover: rgba(0, 230, 0, 0.12);
 }
 
 /* Light mode overrides */
@@ -760,7 +756,7 @@ html {
 .contact-title {
   font-size: 2.8rem;
   font-weight: 800;
-  background: linear-gradient(135deg, #a259f7, #c084fc, #9333ea);
+  background: linear-gradient(135deg, #00a829, #00ff88, #00e600);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
@@ -933,7 +929,7 @@ html {
 }
 
 .form-group.focused label {
-  color: #c084fc;
+  color: #00ff88;
 }
 
 .form-group.has-error label {
@@ -982,9 +978,9 @@ html {
 
 .contact-form input:focus,
 .contact-form textarea:focus {
-  border-color: #c084fc;
-  background: rgba(76, 201, 240, 0.04);
-  box-shadow: 0 0 0 3px rgba(76, 201, 240, 0.1);
+  border-color: #00ff88;
+  background: rgba(0, 230, 0, 0.04);
+  box-shadow: 0 0 0 3px rgba(0, 230, 0, 0.1);
 }
 
 .form-group.has-error input,
@@ -1014,9 +1010,9 @@ html {
   width: 100%;
   padding: 0.9rem 1.5rem;
   margin-top: 0.5rem;
-  background: linear-gradient(135deg, #a259f7 0%, #7c3aed 50%, #9333ea 100%);
+  background: linear-gradient(135deg, #00e600 0%, #00a829 50%, #00c840 100%);
   background-size: 200% 200%;
-  color: #fff;
+  color: #0a0a0a;
   font-weight: 700;
   font-size: 1.05rem;
   border: none;

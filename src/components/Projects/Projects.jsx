@@ -12,7 +12,7 @@ const projects = [
     demo: "https://e-commerce-project-liard-theta.vercel.app/",
     github: "https://github.com/m-bwela/E-Commerce-Project",
     icon: "🛒",
-    gradient: "linear-gradient(135deg, #7c3aed 0%, #a259f7 100%)",
+    gradient: "linear-gradient(135deg, #00a829 0%, #00e600 100%)",
     caseStudy: {
       challenge: "Creating a responsive e-commerce platform with a modern UI and secure backend.",
       solution: "Implemented a React frontend with Tailwind CSS for styling, and a Node.js/Express backend with PostgreSQL for data management.",
@@ -27,7 +27,7 @@ const projects = [
     demo: "https://chat-app-sable-gamma-68.vercel.app/",
     github: "https://github.com/m-bwela/chat-app",
     icon: "💬",
-    gradient: "linear-gradient(135deg, #7c3aed 0%, #a259f7 100%)",
+    gradient: "linear-gradient(135deg, #00a829 0%, #00e600 100%)",
     caseStudy: {
       challenge: "Building real-time bidirectional communication between multiple users simultaneously.",
       solution: "Implemented Socket.io for live messaging with event-driven architecture, with Node.js/Express backend handling concurrent connections.",
@@ -41,7 +41,7 @@ const projects = [
     demo: "https://expense-tracker-xi-ecru-46.vercel.app/",
     github: "https://github.com/m-bwela/Expense-Tracker",
     icon: "💰",
-    gradient: "linear-gradient(135deg, #9333ea 0%, #c084fc 100%)",
+    gradient: "linear-gradient(135deg, #00c840 0%, #00ff88 100%)",
     caseStudy: {
       challenge: "Users needed an intuitive way to categorize and visualize spending patterns.",
       solution: "Built a React app with Material UI components and dynamic chart breakdowns for expense categories.",
@@ -55,7 +55,7 @@ const projects = [
     demo: "https://keeper-app-six-mu.vercel.app/",
     github: "https://github.com/m-bwela/Keeper-App",
     icon: "📝",
-    gradient: "linear-gradient(135deg, #a259f7 0%, #7c3aed 100%)",
+    gradient: "linear-gradient(135deg, #00e600 0%, #00a829 100%)",
     caseStudy: {
       challenge: "Creating a seamless note-taking experience similar to Google Keep with full CRUD operations.",
       solution: "Used React component composition and state management to handle dynamic note creation, editing, and deletion.",
@@ -69,7 +69,7 @@ const projects = [
     demo: null,
     github: "https://github.com/m-bwela/Bookify",
     icon: "📚",
-    gradient: "linear-gradient(135deg, #c084fc 0%, #9333ea 100%)",
+    gradient: "linear-gradient(135deg, #00ff88 0%, #00c840 100%)",
     caseStudy: {
       challenge: "Building a server-side rendered book management system with search and favorites functionality.",
       solution: "Developed a Node.js/Express backend with RESTful API endpoints and server-side templating.",
@@ -83,7 +83,7 @@ const projects = [
     demo: "https://todo-list-project-eight-eta.vercel.app/",
     github: "https://github.com/m-bwela/Todo-list-project",
     icon: "✅",
-    gradient: "linear-gradient(135deg, #7c3aed 0%, #c084fc 100%)",
+    gradient: "linear-gradient(135deg, #00a829 0%, #00ff88 100%)",
     caseStudy: {
       challenge: "Designing a task management flow that is simple yet complete — add, toggle, and remove tasks.",
       solution: "Built with React state management, conditional rendering, and CSS transitions for smooth interactions.",

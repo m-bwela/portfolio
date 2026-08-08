@@ -20,22 +20,22 @@
   align-items: center;
   gap: 0.75rem;
   padding: 1rem 1.5rem;
-  background: linear-gradient(90deg, var(--primary, #a259f7) 0%, var(--accent, #c084fc) 100%);
-  color: white;
+  background: linear-gradient(90deg, var(--primary, #00e600) 0%, var(--accent, #00ff88) 100%);
+  color: #0a0a0a;
   text-decoration: none;
   border-radius: 12px;
-  box-shadow: 0 4px 12px rgba(0, 123, 255, 0.2);
+  box-shadow: 0 4px 12px rgba(0, 230, 0, 0.2);
   transition: all 0.3s ease;
   min-width: 160px;
   border: 2px solid transparent;
 }
 
 .page-nav-btn:hover {
-  background: white;
-  color: var(--primary, #a259f7);
-  border-color: var(--primary, #a259f7);
+  background: #0a0a0a;
+  color: var(--primary, #00e600);
+  border-color: var(--primary, #00e600);
   transform: translateY(-2px);
-  box-shadow: 0 6px 16px rgba(0, 123, 255, 0.3);
+  box-shadow: 0 6px 16px rgba(0, 230, 0, 0.3);
 }
 
 .page-nav-btn.prev-btn {

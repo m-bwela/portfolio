@@ -8,7 +8,7 @@ const bootLines = [
   { base: 'Mounting filesystem ............', result: ' OK' },
   { base: 'Establishing network connections ............', result: ' OK' },
   { base: 'Loading portfolio assets ............', result: ' OK' },
-  { base: 'Applying purple theme ............', result: ' OK' },
+  { base: 'Applying Terminal theme ............', result: ' OK' },
   { base: 'System ready. Launching UI ............', result: ' OK' },
 ];
 

@@ -13,35 +13,35 @@ export default function OnlinePresence() {
             name: 'Twitter',
             icon: 'fab fa-twitter',
             url: 'https://x.com/Tyejoseph1',
-            color: '#7c3aed',
+            color: '#00a829',
             description: 'Follow me for tech updates and insights'
         },
         {
             name: 'LinkedIn',
             icon: 'fab fa-linkedin',
             url: 'https://www.linkedin.com/in/tye-nzambu-07254muzan',
-            color: '#a259f7',
+            color: '#00e600',
             description: 'Connect with me professionally'
         },
         {
             name: 'GitHub',
             icon: 'fab fa-github',
             url: 'https://github.com/m-bwela',
-            color: '#000000',
+            color: '#4dff91',
             description: 'Check out my code and projects'
         },
         {
             name: 'Stack Overflow',
             icon: 'fab fa-stack-overflow',
             url: 'https://stackoverflow.com/users/30053937',
-            color: '#a259f7',
+            color: '#00e600',
             description: 'See my contributions and answers'
         },
         {
             name: 'Geeksforgeeks',
             icon: 'fas fa-code',
             url: 'https://www.geeksforgeeks.org/user/tyejosegbd5/',
-            color: '#c084fc',
+            color: '#00ff88',
             description: 'Explore coding tutorials and challenges'
         },
         {

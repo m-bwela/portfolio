@@ -63,7 +63,10 @@ export default function About() {
                         aria-labelledby="about-accordion-toggle"
                     >
                         <p className='about-description'>
-                            Result-driven Web developer and knowledgeable computer science student with experience in building responsive, user-friendly software applications. My expertise includes using technologies such as React, Node.JS, and REST APIs. Seeking to leverage coding expertise in a fast-paced software development role. Excellent problem solving skills and a strong desire to learn and grow in the field.
+                            I'm a Computer Science student and full-stack developer based in Nairobi, Kenya.
+                            I build web apps end-to-end — from React frontends to Node.js/Express APIs and PostgreSQL databases.
+                            I care about writing code that's clean, shipping things that actually work, and continuously picking up new tools.
+                            Currently open to junior roles and freelance projects where I can contribute and keep growing.
                         </p>
                         <div className='about-skills'>
                             <div className='about-skills-item'>React</div>

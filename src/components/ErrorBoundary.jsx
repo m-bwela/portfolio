@@ -49,14 +49,14 @@ export default class ErrorBoundary extends React.Component {
               }}
               style={{
                 padding: '0.8rem 2rem',
-                background: 'linear-gradient(135deg, #7c3aed, #a78bfa)',
-                color: '#fff',
+                background: 'linear-gradient(135deg, #00a829, #00e600)',
+                color: '#0a0a0a',
                 fontWeight: 600,
                 borderRadius: '2rem',
                 border: 'none',
                 cursor: 'pointer',
                 fontSize: '1rem',
-                boxShadow: '0 4px 16px rgba(124,58,237,0.3)',
+                boxShadow: '0 4px 16px rgba(0,168,41,0.3)',
               }}
             >
               ← Back to Home

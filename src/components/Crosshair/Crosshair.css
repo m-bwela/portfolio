@@ -14,8 +14,8 @@
 /* Four lines extending from the zero-size center */
 .hud-line {
   position: absolute;
-  background: #c084fc;
-  box-shadow: 0 0 5px rgba(162, 89, 247, 0.9);
+  background: #00ff88;
+  box-shadow: 0 0 5px rgba(0, 255, 136, 0.9);
 }
 
 /* horizontal left */
@@ -32,10 +32,10 @@
   position: absolute;
   width: 2px;
   height: 2px;
-  background: #a259f7;
+  background: #00e600;
   top: -1px;
   left: -1px;
-  box-shadow: 0 0 4px rgba(162, 89, 247, 1);
+  box-shadow: 0 0 4px rgba(0, 230, 0, 1);
 }
 
 /* ── Lagging outer ring ──────────────────────────── */
@@ -48,13 +48,13 @@
   margin-top: -24px;
   margin-left: -24px;
   border-radius: 50%;
-  border: 1px solid rgba(162, 89, 247, 0.55);
+  border: 1px solid rgba(0, 230, 0, 0.55);
   pointer-events: none;
   z-index: 99998;
   will-change: transform;
   box-shadow:
-    0 0 10px rgba(162, 89, 247, 0.18),
-    inset 0 0 10px rgba(192, 132, 252, 0.06);
+    0 0 10px rgba(0, 230, 0, 0.18),
+    inset 0 0 10px rgba(0, 255, 136, 0.06);
   transition: opacity 0.15s ease;
 }
 
@@ -73,15 +73,15 @@
 }
 
 .hud-coord-label {
-  color: rgba(162, 89, 247, 0.5);
+  color: rgba(0, 230, 0, 0.5);
   margin-right: 2px;
 }
 
 .hud-coord-value {
-  color: rgba(192, 132, 252, 0.8);
+  color: rgba(0, 255, 136, 0.8);
 }
 
 .hud-coord-sep {
   margin: 0 4px;
-  color: rgba(162, 89, 247, 0.3);
+  color: rgba(0, 230, 0, 0.3);
 }

@@ -1,7 +1,7 @@
 :root {
-  --sidenav-bg: rgba(8, 31, 69, 0.9);
-  --sidenav-accent: #0090ff;
-  --sidenav-text: #ffffff;
+  --sidenav-bg: rgba(0, 30, 0, 0.9);
+  --sidenav-accent: #00e600;
+  --sidenav-text: #d4ffd4;
   --sidenav-shadow: 0 5px 20px rgba(0, 0, 0, 0.2);
   --sidenav-transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
 }
@@ -11,7 +11,7 @@
   left: 0;
   top: 50%;
   transform: translateY(-50%) translateX(-100%);
-  background: rgba(8, 31, 69, 0.95);
+  background: rgba(0, 20, 0, 0.95);
   backdrop-filter: blur(10px);
   -webkit-backdrop-filter: blur(10px);
   border-radius: 0 12px 12px 0;
@@ -19,7 +19,7 @@
   z-index: 99998 !important;
   transition: all 0.3s ease;
   padding: 12px 0;
-  border-right: 3px solid #0090ff;
+  border-right: 3px solid #00e600;
   opacity: 0;
   visibility: hidden;
 }

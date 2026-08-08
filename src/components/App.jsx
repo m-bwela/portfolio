@@ -33,8 +33,8 @@ function PageLoader() {
       <div style={{
         width: 40,
         height: 40,
-        border: '3px solid rgba(124,58,237,0.2)',
-        borderTopColor: '#a78bfa',
+        border: '3px solid rgba(0,230,0,0.15)',
+        borderTopColor: '#00ff88',
         borderRadius: '50%',
         animation: 'spin 0.8s linear infinite',
       }} />
@@ -44,10 +44,10 @@ function PageLoader() {
 }
 
 export default function App() {
-  const [booted, setBooted] = useState(() => sessionStorage.getItem('booted') === 'true');
+  const [booted, setBooted] = useState(() => localStorage.getItem('booted') === 'true');
 
   const handleBootFinish = () => {
-    sessionStorage.setItem('booted', 'true');
+    localStorage.setItem('booted', 'true');
     setBooted(true);
   };
 

@@ -1,16 +1,17 @@
-import React from 'react';
+import React, { lazy, Suspense } from 'react';
 import { NavLink } from 'react-router-dom';
 import { Container, Row, Col } from "react-bootstrap";
 import usePageTitle from '../../hooks/usePageTitle';
 import { Link } from 'react-router-dom';
 import Home2 from './Home2';
-import About from '../About/About';
-import Projects from '../Projects/Projects';
-import Skills from '../Skills';
-import Contact from '../Contact';
 import SideNav from '../SideNav/SideNav';
-import ThemeToggle from '../ThemeToggle';
-import Blog from '../Blog/Blog';
+
+// Lazily loaded below the fold — keeps initial bundle lean
+const About = lazy(() => import('../About/About'));
+const Projects = lazy(() => import('../Projects/Projects'));
+const Skills = lazy(() => import('../Skills'));
+const Contact = lazy(() => import('../Contact'));
+const Blog = lazy(() => import('../Blog/Blog'));
 
 export default function Home() {
     usePageTitle(null); // default title
@@ -45,7 +46,6 @@ export default function Home() {
                     <span className="nav-icon">📞</span>
                     <span className="nav-text">Contact</span>
                 </NavLink>
-                <ThemeToggle />
             </nav>
         </header>
 
@@ -69,18 +69,14 @@ export default function Home() {
                 <div className="portfolio-stats">
                 <div className="stat">
                   <span className="stat-number">1+</span>
-                  <span className="stat-label">Years Experience</span>
+                  <span className="stat-label">Years Coding</span>
                 </div>
                 <div className="stat">
-                  <span className="stat-number">5+</span>
-                  <span className="stat-label">Projects</span>
+                  <span className="stat-number">6</span>
+                  <span className="stat-label">Projects Built</span>
                 </div>
                 <div className="stat">
-                  <span className="stat-number">5+</span>
-                  <span className="stat-label">Clients</span>
-                </div>
-                <div className="stat">
-                  <span className="stat-number">10+</span>
+                  <span className="stat-number">20+</span>
                   <span className="stat-label">Technologies</span>
                 </div>
               </div>
@@ -91,52 +87,52 @@ export default function Home() {
             </Col>
           </Row>
         </Container>
-        <About />
+        <Suspense fallback={null}><About /></Suspense>
       </Container>
-      <div class="marquee-section">
-  <div class="marquee-track">
-    <span class="marquee-item"><span class="marquee-dot"></span> Next.js</span>
-    <span class="marquee-item"><span class="marquee-dot"></span> React</span>
-    <span class="marquee-item"><span class="marquee-dot"></span> Claude API</span>
-    <span class="marquee-item"><span class="marquee-dot"></span> Node.js</span>
-    <span class="marquee-item"><span class="marquee-dot"></span> Python</span>
-    <span class="marquee-item"><span class="marquee-dot"></span> Supabase</span>
-    <span class="marquee-item"><span class="marquee-dot"></span> Stripe</span>
-    <span class="marquee-item"><span class="marquee-dot"></span> TypeScript</span>
-    <span class="marquee-item"><span class="marquee-dot"></span> Tailwind CSS</span>
-    <span class="marquee-item"><span class="marquee-dot"></span> PostgreSQL</span>
-    <span class="marquee-item"><span class="marquee-dot"></span> Next.js</span>
-    <span class="marquee-item"><span class="marquee-dot"></span> React</span>
-    <span class="marquee-item"><span class="marquee-dot"></span> Claude API</span>
-    <span class="marquee-item"><span class="marquee-dot"></span> Node.js</span>
-    <span class="marquee-item"><span class="marquee-dot"></span> Python</span>
-    <span class="marquee-item"><span class="marquee-dot"></span> Supabase</span>
-    <span class="marquee-item"><span class="marquee-dot"></span> Stripe</span>
-    <span class="marquee-item"><span class="marquee-dot"></span> TypeScript</span>
-    <span class="marquee-item"><span class="marquee-dot"></span> Tailwind CSS</span>
-    <span class="marquee-item"><span class="marquee-dot"></span> PostgreSQL</span>
+      <div className="marquee-section">
+  <div className="marquee-track">
+    <span className="marquee-item"><span className="marquee-dot"></span> Next.js</span>
+    <span className="marquee-item"><span className="marquee-dot"></span> React</span>
+    <span className="marquee-item"><span className="marquee-dot"></span> Claude API</span>
+    <span className="marquee-item"><span className="marquee-dot"></span> Node.js</span>
+    <span className="marquee-item"><span className="marquee-dot"></span> Python</span>
+    <span className="marquee-item"><span className="marquee-dot"></span> Supabase</span>
+    <span className="marquee-item"><span className="marquee-dot"></span> Stripe</span>
+    <span className="marquee-item"><span className="marquee-dot"></span> TypeScript</span>
+    <span className="marquee-item"><span className="marquee-dot"></span> Tailwind CSS</span>
+    <span className="marquee-item"><span className="marquee-dot"></span> PostgreSQL</span>
+    <span className="marquee-item"><span className="marquee-dot"></span> Next.js</span>
+    <span className="marquee-item"><span className="marquee-dot"></span> React</span>
+    <span className="marquee-item"><span className="marquee-dot"></span> Claude API</span>
+    <span className="marquee-item"><span className="marquee-dot"></span> Node.js</span>
+    <span className="marquee-item"><span className="marquee-dot"></span> Python</span>
+    <span className="marquee-item"><span className="marquee-dot"></span> Supabase</span>
+    <span className="marquee-item"><span className="marquee-dot"></span> Stripe</span>
+    <span className="marquee-item"><span className="marquee-dot"></span> TypeScript</span>
+    <span className="marquee-item"><span className="marquee-dot"></span> Tailwind CSS</span>
+    <span className="marquee-item"><span className="marquee-dot"></span> PostgreSQL</span>
   </div>
 </div>
-      <Projects />
-        <Skills />
+      <Suspense fallback={null}><Projects /></Suspense>
+        <Suspense fallback={null}><Skills /></Suspense>
 
         <section className="github-stats-section" id="github-stats">
           <h2 className="section-title">GitHub Activity</h2>
           <div className="github-stats-grid">
             <img
-              src="https://github-readme-stats.vercel.app/api?username=m-bwela&show_icons=true&theme=midnight-purple&hide_border=true&bg_color=0d1117&title_color=c084fc&icon_color=a259f7&text_color=d1c4e9"
+              src="https://readmestats.999857.xyz/api?username=m-bwela&show_icons=true&theme=chartreuse-dark&border_radius=2"
               alt="GitHub Stats"
               loading="lazy"
               className="github-stat-card"
             />
             <img
-              src="https://github-readme-stats.vercel.app/api/top-langs/?username=m-bwela&layout=compact&theme=midnight-purple&hide_border=true&bg_color=0d1117&title_color=c084fc&text_color=d1c4e9"
+              src="https://github-readme-stats-ashy-alpha-45.vercel.app/api/top-langs/?username=m-bwela&theme=chartreuse-dark&hide_icons=true&hide_border=true&layout=compact"
               alt="Top Languages"
               loading="lazy"
               className="github-stat-card"
             />
             <img
-              src="https://github-readme-streak-stats.herokuapp.com/?user=m-bwela&theme=midnight-purple&hide_border=true&background=0d1117&ring=a259f7&fire=c084fc&currStreakLabel=c084fc"
+              src="https://github-readme-streak-stats.herokuapp.com/?user=m-bwela&theme=chartreuse-dark&hide_border=true"
               alt="GitHub Streak"
               loading="lazy"
               className="github-stat-card github-stat-wide"
@@ -144,9 +140,9 @@ export default function Home() {
           </div>
         </section>
 
-        <Blog />
+        <Suspense fallback={null}><Blog /></Suspense>
 
-        <Contact />
+        <Suspense fallback={null}><Contact /></Suspense>
     </section>
         </>
     )

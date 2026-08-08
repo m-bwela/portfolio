@@ -165,7 +165,14 @@ export default function Resume() {
                         
                         <div className='resume-download'>
                             <button className="btn" onClick={handleDownloadClick}>
-                                Download Full Resume 📄
+                                Download Resume 📄
+                            </button>
+                            <button
+                                className="btn btn-print"
+                                onClick={() => window.print()}
+                                style={{ marginLeft: '1rem' }}
+                            >
+                                Print / Save as PDF 🖨️
                             </button>
                             <a
                                 ref={downloadRef}

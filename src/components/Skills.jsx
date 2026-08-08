@@ -7,6 +7,7 @@ const skillIcons = {
     HTML: { src: "https://simpleicons.org/icons/html5.svg", color: "#E34F26" },
     CSS: { src: "https://simpleicons.org/icons/css3.svg", color: "#1572B6" },
     JavaScript: { src: "https://simpleicons.org/icons/javascript.svg", color: "#F7DF1E" },
+    TypeScript: { src: "https://simpleicons.org/icons/typescript.svg", color: "#3178C6" },
     React: { src: "https://simpleicons.org/icons/react.svg", color: "#61DAFB" },
     Bootstrap: { src: "https://simpleicons.org/icons/bootstrap.svg", color: "#7952B3" },
     "Material UI": { src: "https://simpleicons.org/icons/mui.svg", color: "#007FFF" },
@@ -79,28 +80,28 @@ export default function Skills() {
                 <h2 className="section-title text-center mb-4">My Skills</h2>
                 <div className="row">
                     <div className="col-md-4">
-                        <h3 style={{ color: '#c084fc', fontWeight: 700, marginBottom: '1rem' }}>Frontend Development</h3>
-                                                <ul>
-                                                    {['HTML', 'CSS', 'JavaScript', 'React', 'Bootstrap', 'Material UI', 'TailwindCSS'].map(skill => (
-                                                        <SkillItem key={skill} name={skill} />
-                                                    ))}
-                                                </ul>
+                        <h3 style={{ color: '#00ff88', fontWeight: 700, marginBottom: '1rem' }}>Frontend Development</h3>
+                        <ul>
+                            {['HTML', 'CSS', 'JavaScript', 'TypeScript', 'React', 'Bootstrap', 'Material UI', 'TailwindCSS'].map(skill => (
+                                <SkillItem key={skill} name={skill} />
+                            ))}
+                        </ul>
                     </div>
                     <div className="col-md-4">
-                        <h3 style={{ color: '#c084fc', fontWeight: 700, marginBottom: '1rem' }}>Backend Development</h3>
-                                                <ul>
-                                                    {['Node.js', 'Express', 'PostgreSQL', 'RESTful APIs', 'MySQL', 'MongoDB'].map(skill => (
-                                                        <SkillItem key={skill} name={skill} />
-                                                    ))}
-                                                </ul>
+                        <h3 style={{ color: '#00ff88', fontWeight: 700, marginBottom: '1rem' }}>Backend Development</h3>
+                        <ul>
+                            {['Node.js', 'Express', 'PostgreSQL', 'RESTful APIs', 'MySQL', 'MongoDB'].map(skill => (
+                                <SkillItem key={skill} name={skill} />
+                            ))}
+                        </ul>
                     </div>
                     <div className="col-md-4">
-                        <h3 style={{ color: '#c084fc', fontWeight: 700, marginBottom: '1rem' }}>Tools & Technologies</h3>
-                                                <ul>
-                                                    {['Git', 'Docker', 'AWS', 'Github', 'Postman', 'VS Code', 'SocketIO', 'Vercel'].map(skill => (
-                                                        <SkillItem key={skill} name={skill} />
-                                                    ))}
-                                                </ul>
+                        <h3 style={{ color: '#00ff88', fontWeight: 700, marginBottom: '1rem' }}>Tools & Technologies</h3>
+                        <ul>
+                            {['Git', 'Docker', 'AWS', 'Github', 'Postman', 'VS Code', 'SocketIO', 'Vercel'].map(skill => (
+                                <SkillItem key={skill} name={skill} />
+                            ))}
+                        </ul>
                     </div>
                 </div>
             </section>

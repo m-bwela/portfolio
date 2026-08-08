@@ -2,7 +2,7 @@
   max-width: 900px;
   margin: 2rem auto;
   padding: 2.5rem 1.5rem;
-  background: linear-gradient(120deg, #1a0025 0%, #000 100%);
+  background: linear-gradient(120deg, #0d1a0f 0%, #050f05 100%);
   border-radius: 1.5rem;
   box-shadow: 0 4px 24px rgba(0, 0, 0, 0.07);
 }
@@ -18,8 +18,8 @@
   display: flex;
   gap: 1.5rem;
   padding: 1.5rem;
-  background: rgba(124, 58, 237, 0.06);
-  border: 1px solid rgba(162, 89, 247, 0.12);
+  background: rgba(0, 168, 41, 0.06);
+  border: 1px solid rgba(0, 230, 0, 0.12);
   border-radius: 1rem;
   transition: all 0.3s ease;
   text-decoration: none;
@@ -27,10 +27,10 @@
 }
 
 .blog-card:hover {
-  background: rgba(124, 58, 237, 0.1);
-  border-color: rgba(162, 89, 247, 0.3);
+  background: rgba(0, 168, 41, 0.1);
+  border-color: rgba(0, 230, 0, 0.3);
   transform: translateY(-3px);
-  box-shadow: 0 8px 24px rgba(124, 58, 237, 0.15);
+  box-shadow: 0 8px 24px rgba(0, 168, 41, 0.15);
 }
 
 .blog-card-icon {
@@ -41,7 +41,7 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  background: rgba(162, 89, 247, 0.1);
+  background: rgba(0, 230, 0, 0.1);
   border-radius: 12px;
 }
 
@@ -53,7 +53,7 @@
 .blog-card-content h3 {
   font-size: 1.15rem;
   font-weight: 700;
-  color: #f3f0ff;
+  color: #d4ffd4;
   margin: 0 0 0.4rem;
 }
 
@@ -61,13 +61,13 @@
   display: flex;
   gap: 1rem;
   font-size: 0.8rem;
-  color: rgba(209, 196, 233, 0.6);
+  color: rgba(164, 212, 164, 0.6);
   margin-bottom: 0.6rem;
 }
 
 .blog-card-content p {
   font-size: 0.92rem;
-  color: #d1c4e9;
+  color: #a0d4a0;
   line-height: 1.6;
   margin: 0;
 }
@@ -82,8 +82,8 @@
 .blog-tag {
   font-size: 0.7rem;
   padding: 0.2rem 0.6rem;
-  background: rgba(162, 89, 247, 0.12);
-  color: #c084fc;
+  background: rgba(0, 230, 0, 0.12);
+  color: #00ff88;
   border-radius: 20px;
   font-weight: 600;
 }
@@ -91,9 +91,9 @@
 .blog-coming-soon {
   text-align: center;
   padding: 2rem;
-  color: rgba(209, 196, 233, 0.5);
+  color: rgba(164, 212, 164, 0.5);
   font-size: 0.95rem;
-  border-top: 1px solid rgba(162, 89, 247, 0.1);
+  border-top: 1px solid rgba(0, 230, 0, 0.1);
   margin-top: 1rem;
 }
 

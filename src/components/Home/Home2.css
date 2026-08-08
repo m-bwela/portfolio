@@ -3,13 +3,13 @@
   display: inline-block;
   margin: 1.5rem 0 1.2rem 1.2rem;
   padding: 0.6rem 1.4rem;
-  background: linear-gradient(90deg, #a259f7 0%, #c084fc 100%);
-  color: #fff;
+  background: linear-gradient(90deg, #00e600 0%, #00ff88 100%);
+  color: #0a0a0a;
   font-weight: 600;
   font-size: 1.08rem;
   border-radius: 2rem;
   text-decoration: none;
-  box-shadow: 0 2px 8px rgba(0,123,255,0.10);
+  box-shadow: 0 2px 8px rgba(0,230,0,0.15);
   letter-spacing: 0.5px;
   transition: background 0.2s, color 0.2s, box-shadow 0.2s, transform 0.2s;
   position: relative;
@@ -17,10 +17,10 @@
 }
 
 .home-link:hover {
-  background: #fff;
-  color: #a259f7;
-  box-shadow: 0 4px 16px rgba(0,123,255,0.18);
-  border: 1.5px solid #a259f7;
+  background: #0a0a0a;
+  color: #00e600;
+  box-shadow: 0 4px 16px rgba(0,230,0,0.25);
+  border: 1.5px solid #00e600;
   transform: translateY(-2px) scale(1.04);
   text-decoration: underline;
 }
@@ -46,7 +46,7 @@
 }
 
 .Typewriter__cursor {
-  color: #c084fc;
+  color: #00ff88;
   font-size: 2.2rem;
   animation: blink 1s infinite;
 }

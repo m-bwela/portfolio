@@ -2,7 +2,7 @@
 .page-container {
   min-height: 100vh;
   padding: 2rem 1rem;
-  background: linear-gradient(135deg, #141e30 0%, #243b55 100%);
+  background: linear-gradient(135deg, #050f05 0%, #0d1a0f 100%);
 }
 
 .home-link-wrap {
@@ -18,13 +18,13 @@
   justify-content: center;
   gap: 0.4rem;
   padding: 0.6rem 1.2rem;
-  background: linear-gradient(90deg, #a259f7 0%, #c084fc 100%);
-  color: #fff;
+  background: linear-gradient(90deg, #00e600 0%, #00ff88 100%);
+  color: #0a0a0a;
   font-weight: 600;
   font-size: 1.02rem;
   border-radius: 999px;
   text-decoration: none;
-  box-shadow: 0 2px 8px rgba(0,123,255,0.10);
+  box-shadow: 0 2px 8px rgba(0,230,0,0.15);
   letter-spacing: 0.4px;
   transition: background 0.18s, color 0.18s, box-shadow 0.18s, transform 0.18s;
   position: relative;
@@ -32,30 +32,30 @@
 }
 
 .home-link:hover {
-  background: #fff;
-  color: #a259f7;
-  box-shadow: 0 4px 16px rgba(0,123,255,0.18);
-  border: 1.5px solid #a259f7;
+  background: #0a0a0a;
+  color: #00e600;
+  box-shadow: 0 4px 16px rgba(0,230,0,0.25);
+  border: 1.5px solid #00e600;
   transform: translateY(-2px) scale(1.03);
   text-decoration: none;
 }
 
 .resume.section-bg {
-  background: linear-gradient(120deg, #1a1a2e 0%, #16213e 100%);
+  background: linear-gradient(120deg, #080f08 0%, #0d1a0f 100%);
   border-radius: 1rem;
-  box-shadow: 0 8px 32px rgba(0,0,0,0.2), 0 0 20px rgba(76,201,240,0.2);
+  box-shadow: 0 8px 32px rgba(0,0,0,0.2), 0 0 20px rgba(0,230,0,0.12);
   padding: 2.5rem;
   margin: 0 auto;
   max-width: 900px;
   position: relative;
   overflow: hidden;
-  border: 1px solid rgba(76,201,240,0.3);
+  border: 1px solid rgba(0,230,0,0.2);
   animation: subtlePulseGlow 4s ease-in-out infinite;
 }
 
 @keyframes subtlePulseGlow {
-  0%, 100% { box-shadow: 0 8px 32px rgba(0,0,0,0.2), 0 0 20px rgba(76,201,240,0.2); }
-  50% { box-shadow: 0 8px 32px rgba(0,0,0,0.2), 0 0 30px rgba(76,201,240,0.4); }
+  0%, 100% { box-shadow: 0 8px 32px rgba(0,0,0,0.2), 0 0 20px rgba(0,230,0,0.12); }
+  50% { box-shadow: 0 8px 32px rgba(0,0,0,0.2), 0 0 30px rgba(0,230,0,0.25); }
 }
 
 .resume.section-bg::before {
@@ -137,12 +137,12 @@
   margin-bottom: 2.5rem;
   position: relative;
   padding-left: 1rem;
-  border-left: 3px solid rgba(76,201,240,0.5);
+  border-left: 3px solid rgba(0,230,0,0.5);
 }
 
 .resume-section h3 {
   font-size: 1.8rem;
-  color: #c084fc;
+  color: #00ff88;
   margin-bottom: 1.2rem;
   position: relative;
 }
@@ -170,7 +170,7 @@
 
 .resume-item h5 {
   font-size: 0.9rem;
-  color: #7c3aed;
+  color: #00a829;
   margin-bottom: 1rem;
   font-weight: 500;
 }
@@ -188,17 +188,17 @@
 }
 
 .resume-skills span {
-  background: rgba(76,201,240,0.15);
-  color: #ffffff;
+  background: rgba(0,230,0,0.12);
+  color: #d4ffd4;
   padding: 0.5rem 1rem;
   border-radius: 2rem;
   font-size: 0.9rem;
-  border: 1px solid rgba(76,201,240,0.3);
+  border: 1px solid rgba(0,230,0,0.25);
   transition: all 0.3s ease;
 }
 
 .resume-skills span:hover {
-  background: rgba(76,201,240,0.3);
+  background: rgba(0,230,0,0.25);
   transform: translateY(-3px);
 }
 
@@ -208,14 +208,14 @@
 }
 
 .resume-download .btn {
-  background: linear-gradient(90deg, #c084fc 0%, #7c3aed 100%);
-  color: #fff;
+  background: linear-gradient(90deg, #00ff88 0%, #00a829 100%);
+  color: #0a0a0a;
   font-weight: 600;
   padding: 0.8rem 2.5rem;
   border-radius: 0.7rem;
   font-size: 1.1rem;
   border: none;
-  box-shadow: 0 4px 15px rgba(76,201,240,0.3);
+  box-shadow: 0 4px 15px rgba(0,230,0,0.25);
   transition: all 0.3s ease;
   text-decoration: none;
   display: inline-block;
@@ -226,12 +226,72 @@
 
 .resume-download .btn:hover {
   transform: translateY(-3px);
-  box-shadow: 0 8px 25px rgba(76,201,240,0.4);
-  background: linear-gradient(90deg, #7c3aed 0%, #3a0ca3 100%);
+  box-shadow: 0 8px 25px rgba(0,230,0,0.4);
+  background: linear-gradient(90deg, #00a829 0%, #00e600 100%);
 }
 
-.resume-download .btn:active {
-  transform: translateY(1px);
+.resume-download .btn-print {
+  background: transparent;
+  color: #00ff88;
+  border: 1.5px solid rgba(0,230,0,0.4);
+  box-shadow: none;
+}
+
+.resume-download .btn-print:hover {
+  background: rgba(0,230,0,0.08);
+  box-shadow: 0 4px 15px rgba(0,230,0,0.15);
+}
+
+/* ── Print / Save as PDF ────────────────────────── */
+@media print {
+  /* Hide everything except the resume content */
+  body { background: #fff !important; color: #111 !important; }
+  .home-link-wrap, .resume-download, .email-overlay,
+  header, nav, footer, .scroll-progress-btn,
+  .chatbot-container, .hud-crosshair, .hud-ring, .hud-coords { display: none !important; }
+
+  .page-container { padding: 0; background: none !important; min-height: unset; }
+
+  .resume.section-bg {
+    background: #fff !important;
+    border: none !important;
+    box-shadow: none !important;
+    animation: none !important;
+    padding: 0 !important;
+    max-width: 100% !important;
+  }
+
+  .resume.section-bg::before { display: none; }
+
+  .resume-title { color: #111 !important; font-size: 2rem; }
+
+  .resume-content p { color: #333 !important; }
+
+  .resume-section {
+    border-left: 3px solid #00a829 !important;
+    margin-bottom: 1.5rem;
+    page-break-inside: avoid;
+  }
+
+  .resume-section h3 { color: #00a829 !important; font-size: 1.2rem; margin-bottom: 0.6rem; }
+
+  .resume-item {
+    background: none !important;
+    border: 1px solid #e0e0e0 !important;
+    box-shadow: none !important;
+    transform: none !important;
+    page-break-inside: avoid;
+  }
+
+  .resume-item h4 { color: #111 !important; }
+  .resume-item h5 { color: #00a829 !important; }
+  .resume-item p  { color: #444 !important; }
+
+  .resume-skills span {
+    background: none !important;
+    border: 1px solid #00a829 !important;
+    color: #006600 !important;
+  }
 }
 
 /* Mobile responsiveness */
@@ -284,15 +344,15 @@
 }
 
 .email-popup {
-  background: linear-gradient(135deg, #1a0025 0%, #0d0d1a 100%);
-  border: 1px solid rgba(162, 89, 247, 0.3);
+  background: linear-gradient(135deg, #0d1a0f 0%, #080f08 100%);
+  border: 1px solid rgba(0, 230, 0, 0.3);
   border-radius: 1.2rem;
   padding: 2.5rem 2rem;
   max-width: 400px;
   width: 90%;
   text-align: center;
   position: relative;
-  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5), 0 0 40px rgba(162, 89, 247, 0.1);
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5), 0 0 40px rgba(0, 230, 0, 0.08);
   animation: popUp 0.3s ease;
 }
 
@@ -324,14 +384,14 @@
 }
 
 .email-popup h3 {
-  color: #c084fc;
+  color: #00ff88;
   font-size: 1.25rem;
   font-weight: 700;
   margin: 0 0 0.5rem;
 }
 
 .email-popup p {
-  color: #d1c4e9;
+  color: #d4ffd4;
   font-size: 0.9rem;
   margin: 0 0 1.2rem;
   line-height: 1.5;
@@ -341,10 +401,10 @@
   display: block;
   width: 100%;
   padding: 0.8rem 1rem;
-  background: rgba(255, 255, 255, 0.06);
-  border: 1px solid rgba(162, 89, 247, 0.25);
+  background: rgba(0, 230, 0, 0.05);
+  border: 1px solid rgba(0, 230, 0, 0.2);
   border-radius: 0.6rem;
-  color: #f3f0ff;
+  color: #d4ffd4;
   font-size: 1rem;
   outline: none;
   transition: border-color 0.2s, box-shadow 0.2s;
@@ -353,19 +413,19 @@
 }
 
 .popup-input:focus {
-  border-color: #a259f7;
-  box-shadow: 0 0 0 3px rgba(162, 89, 247, 0.15);
+  border-color: #00e600;
+  box-shadow: 0 0 0 3px rgba(0, 230, 0, 0.12);
 }
 
 .popup-input::placeholder {
-  color: rgba(209, 196, 233, 0.4);
+  color: rgba(164, 212, 164, 0.4);
 }
 
 .popup-submit {
   width: 100%;
   padding: 0.8rem;
-  background: linear-gradient(90deg, #a259f7 0%, #7c3aed 100%);
-  color: #fff;
+  background: linear-gradient(90deg, #00e600 0%, #00a829 100%);
+  color: #0a0a0a;
   font-weight: 700;
   font-size: 1rem;
   border: none;
